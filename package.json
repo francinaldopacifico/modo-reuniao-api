@@ -1,0 +1,13 @@
+{
+  "name": "modo-reuniao-api",
+  "version": "1.0.0",
+  "description": "API para validação de licenças do Modo Reunião",
+  "main": "servidor.js",
+  "scripts": {
+    "start": "node servidor.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "better-sqlite3": "^11.0.0"
+  }
+}
